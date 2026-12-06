@@ -4,45 +4,75 @@
   <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=c%2B%2B" />
   <img src="https://img.shields.io/badge/Projects-6-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github" />
 </p>📌 About This Repository
 
-Welcome to my Virtual Work Internship – C++ Projects repository.
+Welcome to my Virtual Work Internship – C++ Development repository.
 
-This repository showcases my practical programming journey through six C++ projects. Each project is focused on strengthening programming fundamentals, developing logical thinking, and applying concepts to practical problems.
+This repository showcases six practical C++ projects developed as part of my Virtual Work Internship.
 
-My goal is to improve my coding skills through consistent practice and hands-on development.
+Each project focuses on applying programming concepts, strengthening logical thinking, and developing problem-solving skills through hands-on implementation.
 
 ---
 
 🚀 Project Portfolio
 
-No.| Project| Description| Status
-01| Basic Calculator| Performs basic arithmetic operations using C++.| ✅ Completed
-02| Project 02| Coming soon.| ⏳ Upcoming
-03| Project 03| Coming soon.| ⏳ Upcoming
-04| Project 04| Coming soon.| ⏳ Upcoming
-05| Project 05| Coming soon.| ⏳ Upcoming
-06| Project 06| Coming soon.| ⏳ Upcoming
-
----
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Name</th>
+      <th>Description</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01</td>
+      <td>Basic Calculator</td>
+      <td>Performs basic arithmetic operations using C++.</td>
+      <td>✅ Completed</td>
+    </tr>
+    <tr>
+      <td>02</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>04</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>05</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>06</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+  </tbody>
+</table>---
 
 🛠️ Tech Stack
 
-- Programming Language: C++
-- Code Editor: Visual Studio Code
-- Version Control: Git
-- Code Hosting: GitHub
-
-🎯 Learning Objectives
-
-- Strengthen C++ programming fundamentals.
-- Improve problem-solving and logical thinking.
-- Understand functions, loops and conditional statements.
-- Develop practical programming projects.
-- Learn version control and project management using Git and GitHub.
-
-📂 Repository Structure
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-Programming-blue?logo=c%2B%2B" />
+  <img src="https://img.shields.io/badge/VS_Code-Editor-blue?logo=visualstudiocode" />
+  <img src="https://img.shields.io/badge/Git-Version_Control-orange?logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-Repository-black?logo=github" />
+</p>📂 Repository Structure
 
 Virtual-Work-Internship/
 │
@@ -56,11 +86,17 @@ Virtual-Work-Internship/
 ├── Project-05/
 └── Project-06/
 
-📈 Progress
+🎯 Learning Objectives
 
-1 / 6 Projects Completed
+- Strengthening C++ programming fundamentals.
+- Improving logical thinking and problem-solving abilities.
+- Understanding functions, loops and conditional statements.
+- Building practical programming projects.
+- Learning Git and GitHub for version control.
 
-This repository will be updated as I progress through the internship.
+📈 Project Progress
+
+<p><b>1 of 6 Projects Completed</b></p><img src="https://img.shields.io/badge/Progress-16.7%25-success?style=for-the-badge" />This repository will be regularly updated as I complete each project.
 
 ---
 
@@ -75,7 +111,7 @@ Interested in C++ Development, Problem Solving and Software Engineering.
 ---
 
 <p align="center">
-  <b>Learning • Building • Improving</b>
+  <b>LEARN • BUILD • IMPROVE</b>
   <br/>
-  Consistency is the key to growth.
+  Building skills one project at a time.
 </p>
