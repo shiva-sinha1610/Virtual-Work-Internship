@@ -34,9 +34,9 @@ Each project focuses on applying programming concepts, strengthening logical thi
     </tr>
     <tr>
       <td>02</td>
-      <td>Coming Soon</td>
-      <td>Upcoming C++ project.</td>
-      <td>⏳ Pending</td>
+      <td>Number Guessing game</td>
+      <td>Interactive number guessing game (1-100)</td>
+      <td>✅ Completed</td>
     </tr>
     <tr>
       <td>03</td>
