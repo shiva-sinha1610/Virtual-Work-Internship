@@ -1,2 +1,117 @@
-# Virtual-Work-Internship
-A collection of C++ projects completed as part of my virtual work internship
+💻 Virtual Work Internship | C++ Development
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=c%2B%2B" />
+  <img src="https://img.shields.io/badge/Projects-6-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge" />
+</p>📌 About This Repository
+
+Welcome to my Virtual Work Internship – C++ Development repository.
+
+This repository showcases six practical C++ projects developed as part of my Virtual Work Internship.
+
+Each project focuses on applying programming concepts, strengthening logical thinking, and developing problem-solving skills through hands-on implementation.
+
+---
+
+🚀 Project Portfolio
+
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Name</th>
+      <th>Description</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01</td>
+      <td>Basic Calculator</td>
+      <td>Performs basic arithmetic operations using C++.</td>
+      <td>✅ Completed</td>
+    </tr>
+    <tr>
+      <td>02</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>04</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>05</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+    <tr>
+      <td>06</td>
+      <td>Coming Soon</td>
+      <td>Upcoming C++ project.</td>
+      <td>⏳ Pending</td>
+    </tr>
+  </tbody>
+</table>---
+
+🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-Programming-blue?logo=c%2B%2B" />
+  <img src="https://img.shields.io/badge/VS_Code-Editor-blue?logo=visualstudiocode" />
+  <img src="https://img.shields.io/badge/Git-Version_Control-orange?logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-Repository-black?logo=github" />
+</p>📂 Repository Structure
+
+Virtual-Work-Internship/
+│
+├── Basic Calculator/
+│   ├── Basic_calculator.cpp
+│   └── Basic_calculator.exe
+│
+├── Project-02/
+├── Project-03/
+├── Project-04/
+├── Project-05/
+└── Project-06/
+
+🎯 Learning Objectives
+
+- Strengthening C++ programming fundamentals.
+- Improving logical thinking and problem-solving abilities.
+- Understanding functions, loops and conditional statements.
+- Building practical programming projects.
+- Learning Git and GitHub for version control.
+
+📈 Project Progress
+
+<p><b>1 of 6 Projects Completed</b></p><img src="https://img.shields.io/badge/Progress-16.7%25-success?style=for-the-badge" />This repository will be regularly updated as I complete each project.
+
+---
+
+👨‍💻 Developer
+
+Shiva Sinha
+
+CSE Undergraduate | IIIT Bhubaneswar
+
+Interested in C++ Development, Problem Solving and Software Engineering.
+
+---
+
+<p align="center">
+  <b>LEARN • BUILD • IMPROVE</b>
+  <br/>
+  Building skills one project at a time.
+</p>
