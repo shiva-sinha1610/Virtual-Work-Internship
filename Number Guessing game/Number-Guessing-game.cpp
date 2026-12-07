@@ -3,7 +3,7 @@
 #include <ctime> 
 #include <limits>
 using namespace std;
-int main()
+int main() 
 {
    
     srand(time(0)); 
