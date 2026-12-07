@@ -1,6 +1,6 @@
 #include <iostream>
 #include <cstdlib>
-#include <ctime>
+#include <ctime> 
 #include <limits>
 using namespace std;
 int main()
