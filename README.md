@@ -110,3 +110,15 @@ Interested in C++ Development, Problem Solving and Software Engineering.
   <br/>
   Building skills one project at a time.
 </p>
+
+---
+
+🌱 Follow My Journey
+
+I'm documenting my progress as I learn, build projects, solve problems, and grow as a developer.
+
+Every commit represents a step forward. Every mistake is an opportunity to learn.
+
+Learning today. Building tomorrow.
+
+⭐ If you find this repository useful, consider giving it a star!
