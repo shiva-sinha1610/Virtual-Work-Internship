@@ -74,18 +74,13 @@ Each project focuses on applying programming concepts, strengthening logical thi
   <img src="https://img.shields.io/badge/GitHub-Repository-black?logo=github" />
 </p>📂 Repository Structure
 
-Virtual-Work-Internship/
-│
-├── Basic Calculator/
-│   ├── Basic_calculator.cpp
-│   └── Basic_calculator.exe
-│
-├── Project-02/
-├── Project-03/
-├── Project-04/
-├── Project-05/
-└── Project-06/
+## 💻 Virtual Work Internship Projects
 
+- **Project 01:** Basic Calculator (C++)
+- **Project 02:** Number Guessing Game (C++)
+- **Project 03:** Hotel Management System (C++)
+- **Project 04:** Tic-Tac-Toe Game (C++)
+- **Project 05:** Contact Management System (C++)
 🎯 Learning Objectives
 
 - Strengthening C++ programming fundamentals.
